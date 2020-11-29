@@ -1,8 +1,8 @@
 ## Estudiantes: 
-### Ronald Sancho Madrigal B66666 
-### Graciela Porras Rojas B75923 
-### Randall Centeno Vargas B61776 
-### Jordan Castillo Arias B61599
+Ronald Sancho Madrigal B66666 
+Graciela Porras Rojas B75923 
+Randall Centeno Vargas B61776 
+Jordan Castillo Arias B61599
 
 # Descripción del Proyecto
 Para el primer entregable del segundo proyecto se va a programar un servidor HTTP y HTTPS a través del lenguaje de programación Java.
