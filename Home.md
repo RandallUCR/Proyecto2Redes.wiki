@@ -13,3 +13,9 @@ Para el primer entregable del segundo proyecto se va a programar un servidor HTT
 
 # Referencias Bibliográficas
 Andy Feng. (2020). Crear un servidor HTTP simple en Java. Recuperado de: https://programacion.net/articulo/crear_un_servidor_http_simple_en_java_1059
+GlobalSign. (2020). Java keytool - Create keystore. Recuperado de: 
+https://support.globalsign.com/digital-certificates/digital-certificate-installation/java-keytool-create-keystore
+Mathias Braun. (2019). Simple Java HTTPS server. Recuperado de: 
+https://stackoverflow.com/questions/2308479/simple-java-https-server
+Oracle. (s.f). Class HttpsServer. Recuperado de:
+https://docs.oracle.com/javase/8/docs/jre/api/net/httpserver/spec/com/sun/net/httpserver/HttpsServer.html
