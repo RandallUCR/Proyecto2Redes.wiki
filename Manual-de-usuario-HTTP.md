@@ -1,10 +1,19 @@
 ## Protocolo HTTP
+* Una vez que el servidor esté corriendo el cliente puede ir a su navegador para acceder a las páginas que contiene el servidor
+
+* Para acceder a la página inicial del servidor se puede digitar la url **http://localhost:8080** como viene en la siguiente imagen
 
 ![image](https://user-images.githubusercontent.com/43789304/100527948-f03b2800-319c-11eb-897d-5a038393782d.png)
 
+   Una vez que digitó esa URL y le dio "Enter" se va a desplegar la siguiente página
+
 ![image](https://user-images.githubusercontent.com/43789304/100553278-a9a80500-3252-11eb-8fe9-cc1535fee01f.png)
 
+* Para acceder a la página inicial también se puede hacer digitando la siguiente url **http://localhost:8080/index**
+
 ![image](https://user-images.githubusercontent.com/43789304/100553315-086d7e80-3253-11eb-87eb-028649aa40d9.png)
+
+   Una vez que digitó esa URL y le dio "Enter" se va a desplegar la siguiente página
 
 ![image](https://user-images.githubusercontent.com/43789304/100553329-1b804e80-3253-11eb-91e0-be58a982dafb.png)
 
