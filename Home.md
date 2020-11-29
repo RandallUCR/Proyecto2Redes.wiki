@@ -5,8 +5,7 @@ Randall Centeno Vargas B61776
 Jordan Castillo Arias B61599
 
 # Descripción del Proyecto
-Para el primer entregable del segundo proyecto se va a programar un servidor HTTP y HTTPS a través del lenguaje de programación Java.
-
+Para el primer entregable del segundo proyecto se va a programar un servidor HTTP y HTTPS a través del lenguaje de programación Java. A través de este los clientes pueden acceder desde su navegador a las rutas establecidas en el servidor y en el caso de que no se agregue la ruta correcta mostrar el mensaje de error 404, el cual se utiliza para cuando una página no se haya encontrado.
 # Objetivos
 1. Investigar sobre los protocolos de transferencia de datos HTTP y HTTPS para poder crear el servidor local y poder mostrar las distintas paginas.
 2. Elaborar los servidores locales con los protocolos HTTP y HTTPS para mostrar las distintas paginas que contenga dichos servidores.
